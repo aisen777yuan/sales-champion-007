@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.sqlite3
+*.sqlite3-*
+config.json
+sales-champion-007-data/
+work/
